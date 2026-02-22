@@ -1,0 +1,20 @@
+{
+  "version": 8,
+  "name": "CartoDB Positron",
+  "sources": {
+    "carto": {
+      "type": "raster",
+      "tiles": [
+        "https://cartodb-basemaps-a.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png"
+      ],
+      "tileSize": 256
+    }
+  },
+  "layers": [
+    {
+      "id": "carto",
+      "type": "raster",
+      "source": "carto"
+    }
+  ]
+}
